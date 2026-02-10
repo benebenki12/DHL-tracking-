@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DHL Tracking</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #cc0000, #ffcc00, #cc0000);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .fly-path {
+      width: 100%;
+      height: 60px;
+      position: relative;
+      overflow: hidden;
+      margin: 20px 0;
+      border-radius: 8px;
+      background: #ffcc00;
+      display: flex;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    .fly-path span {
+      position: absolute;
+      white-space: nowrap;
+      font-size: 28px;
+      font-weight: 900;
+      color: #cc0000;
+      font-family: 'Arial Black', Arial, Helvetica, sans-serif;
+      letter-spacing: 2px;
+      animation: slideMessage 15s linear infinite; /* slower */
+    }
+
+    @keyframes slideMessage {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    header, .container, footer {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(3px);
+      position: relative;
+      z-index: 10;
+      border-radius: 12px;
+    }
+
+    header {
+      padding: 10px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      margin: 20px auto;
+      width: fit-content;
+    }
+
+    header h1 {
+      font-size: 48px;
+      font-weight: 900;
+      color: #cc0000;
+      margin: 0;
+      letter-spacing: 4px;
+      font-family: 'Arial Black', Arial, Helvetica, sans-serif;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .status {
+      font-size: 20px;
+      font-weight: bold;
+      color: green;
+      margin: 15px 0;
+    }
+
+    .timestamp {
+      color: #444;
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+
+    .details {
+      background: rgba(255,255,255,0.9);
+      padding: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .diagram {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 20px 0 10px 0;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .arrow {
+      font-size: 28px;
+      color: green;
+    }
+
+    .box {
+      background: rgba(255,255,255,0.9);
+      border: 1px solid #ddd;
+      padding: 12px;
+      margin-bottom: 10px;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin: 20px auto 40px auto;
+      width: fit-content;
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(2px);
+      border-radius: 8px;
+    }
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>DHL</h1>
+  </header>
+
+  <div class="container">
+    <p>This shipment is handled by:
+      <a href="#" style="color:#cc0000; text-decoration:none; font-weight:bold;">DHL Global Forwarding Customer Service</a>
+    </p>
+
+    <p class="status">SHIPMENT IN TRANSIT AND CLEARANCE FEE OF 19,399 (NGN) HAS TO BE PAID IMMEDIATELY IT GET'S TO NIGERIA -- DHL CLEARANCE AGENT (delivery clearing officer) WHATSAPP CONTACT :: +2349037518358</p>
+
+    <p class="timestamp"><strong>TUESDAY, 10 FEBRUARY  2026, Nnamdi Azikiwe International Airport, Abuja (ABV) Nigeria.</strong></p>
+
+    <div class="details">
+      <div><strong>Origin:</strong> London Gatwick International Airport United Kingdom</div>
+      <div><strong>Destination:</strong> Nnamdi Azikiwe International Airport, Abuja (ABV) Nigeria</div>
+    </div>
+
+    <!-- Moving DHL-style message -->
+    <div class="fly-path">
+      <span>YOUR PACKAGE 📦 IS ON IT'S WAY TO NIGERIA 🇳🇬</span>
+    </div>
+
+    <!-- ORIGIN → DESTINATION -->
+    <div class="diagram">
+      <span>London Gatwick International Airport United Kingdom</span>
+      <span class="arrow">✈️➡️</span>
+      <span>Nnamdi Azikiwe International Airport, Abuja (ABV) Nigeria</span>
+    </div>
+
+    <div class="more-details">
+      <h3>More Shipment Details</h3>
+      <div class="box"><strong> CLEARANCE FEE :</strong> 10 pounds (GBP)  converted to NGN 19,399 naira (NGN) </div>
+      <div class="box"><strong>Service:</strong> DHL EXPRESS</div>
+      <div class="box"><strong>Weight:</strong> 220 g</div>
+      <div class="box"><strong>Date Of When The Package Will Arrive In Nigeria:</strong> 11/02/2026</div>
+      <div class="box"><strong>Dhl Delivery Agent (Delivery Clearing Officer) NAME:</strong> ISAAC MICHAEL</div>
+      <div class="box"><strong>Item:</strong> Brand New IPhone 16 Plus 512 GB</div>
+      <div class="box"><strong>Colour:</strong> Blue</div>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 DHL International. All rights reserved.
+  </footer>
+</body>
+</html>
